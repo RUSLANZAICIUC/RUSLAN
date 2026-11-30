@@ -61,7 +61,7 @@
 *.spriteatlasv2         unity-yaml
 *.terrainlayer          unity-yaml
 *.unity                 unity-yaml
-*.wlt                   unity-yaml linguist-generated
+*.wlt                   text eol=lf linguist-language=YAML linguist-generated=true
 
 # "physic" for 3D but "physics" for 2D
 *.physicMaterial        unity-yaml
